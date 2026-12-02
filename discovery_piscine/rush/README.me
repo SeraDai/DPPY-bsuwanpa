@@ -1,0 +1,18 @@
+John & William: Online to Drama Dialogue Studio
+
+Purpose
+An interactive command-line Python application designed to create, view, play, search, and manage branching dialogue scenes with play statistics. 
+It comes preloaded with a drama storyline following John and William (from an online spark and meeting in person to toxic behavior, a breakup, and returning to Mom's house).
+
+Main Features
+1. Scene Management (CRUD): Add new dialogue scenes with two choices and outcomes, view all scenes, 
+play interactive scenes with play-count tracking, and delete scenes while protecting the opening scene (SC01).
+2. Search & Statistics: Search scenes by speaker or dialogue keyword, and view summary statistics including total scenes, total plays, and the most-played scene.
+3. Input Validation: Handles invalid menu numbers, non-integer inputs, blank fields, duplicate scene IDs, and missing IDs safely without crashing.
+4. JSON Persistence (Bonus): Automatically loads saved scenes from john_william_story.json on startup and saves progress manually or on exit.
+
+How to Run
+1. Navigate to the rush/ directory in your terminal.
+2. Run the program using Python 3: python3 john_william_drama.py
+(On Windows, you may also use python john_william_drama.py.)
+3. Follow the on-screen menu prompts (1–7) to interact with the program.
